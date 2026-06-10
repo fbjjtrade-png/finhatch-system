@@ -38,7 +38,7 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "fxlocus-system"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "ee285a19-2e31-49da-b47e-5af3742d73d2"
 
 [[r2_buckets]]
 binding = "R2_ASSETS"
